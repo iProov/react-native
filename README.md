@@ -26,7 +26,7 @@ The iProov Biometrics React Native SDK wraps iProov's native iOS (Swift) and And
 
 ## Upgrading from 3.x
 
-This version uses the iProov iOS SDK 14.0.0 and Android SDK 12.0.0. To upgrade an app from `@iproov/react-native` 3.x to 4.x:
+This version uses the iProov iOS SDK 14.1.0 and Android SDK 12.1.1. To upgrade an app from `@iproov/react-native` 3.x to 4.x:
 
 - Stop reading `event.params.frame` in `EVENT_SUCCESS` and `EVENT_FAILURE`. The SDKs no longer return a frame of the user.
 - Remove `orientation` from your `Options`. `Options.PORTRAIT`, `Options.LANDSCAPE`, `Options.REVERSE_PORTRAIT` and `Options.REVERSE_LANDSCAPE` are removed.
@@ -45,7 +45,7 @@ You can obtain API credentials by registering on the [iProov Partner Portal](htt
 	
 	```json
 	"dependencies": {
-	  "@iproov/react-native": "4.0.0"
+	  "@iproov/react-native": "4.1.0"
 	}
 	```
 
@@ -56,6 +56,8 @@ You can obtain API credentials by registering on the [iProov Partner Portal](htt
 	```
 
 ### iOS installation
+
+The SDK currently installs through CocoaPods only. We plan to add Swift Package Manager support once React Native's support for it is stable.
 
 1. Add an `NSCameraUsageDescription` entry to your app's Info.plist, with the reason why your app requires camera access (e.g. “To iProov you in order to verify your identity.”)
 
